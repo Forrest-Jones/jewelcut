@@ -8,14 +8,17 @@ JewelCut
 
 One gem a day. Cut it into triangles and find the jewel: the single best cut out of hundreds. A 60-second daily geometry puzzle with streaks, leaderboards and comment-able results.
 
-## Links (fill in after upload)
+## Links
 
-- App listing: https://developers.reddit.com/apps/jewelcut ← replace with the actual slug shown after `devvit upload`
-- Demo subreddit: https://www.reddit.com/r/<TEST_SUB>/
-- Demo post (running today's gem): https://www.reddit.com/r/<TEST_SUB>/comments/<POST_ID>/
+- App listing: https://developers.reddit.com/apps/jewelcut
+- Demo subreddit: https://www.reddit.com/r/jewelcut_dev/
+- Playtest URL: https://www.reddit.com/r/jewelcut_dev/?playtest=jewelcut
+- Demo post (today's gem): https://www.reddit.com/r/jewelcut_dev/comments/1y9e5pw/jewelcut_1_fair_cut_mon_nov_30/
 - Public repo: https://github.com/Forrest-Jones/jewelcut
 - Web preview (same game, offline mode): https://forrest-jones.github.io/jewelcut/
 - Video (optional, <1 min, YouTube/Vimeo): <URL>
+
+Note: r/jewelcut_dev is the Devvit playtest subreddit (2 members, under the 200 cap). Devvit created it as private. Before judging, set the community to public in Reddit Mod tools → Settings → Discovery so the demo post is reachable. The app was uploaded (v0.0.1, playtest v0.0.1.2) but not published, as required.
 
 ## About the project
 
