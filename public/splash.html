@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JewelCut</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <link rel="modulepreload" href="splash.js">
+    <style>
+    .splash {
+      height: 100dvh;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      align-items: center;
+      gap: 18px;
+      padding: 16px 22px;
+      max-width: 620px;
+      margin: 0 auto;
+    }
+    #sp-gem {
+      width: min(38vw, 170px);
+      aspect-ratio: 1;
+    }
+    .splash h1 {
+      margin: 0;
+      font-size: 30px;
+      letter-spacing: 0.01em;
+    }
+    .splash h1 span {
+      background: linear-gradient(90deg, #7ef9ff, #8b6bff, #ff5cd6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .tag {
+      margin: 2px 0 10px;
+      color: #b3a9d9;
+      font-size: 13px;
+    }
+    #sp-num {
+      font-weight: 800;
+      color: #ffd166;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    #sp-goal {
+      margin: 4px 0 12px;
+      font-size: 15px;
+    }
+    #sp-meta {
+      color: #b3a9d9;
+      font-size: 12px;
+      margin-top: 8px;
+      min-height: 16px;
+    }
+    @media (max-width: 380px) {
+      .splash {
+        grid-template-columns: 1fr;
+        text-align: center;
+        justify-items: center;
+      }
+      #sp-gem {
+        width: 110px;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <main class="splash">
+      <canvas id="sp-gem" aria-hidden="true"></canvas>
+      <div>
+        <h1><span>JewelCut</span></h1>
+        <p class="tag">One gem a day. Cut it into triangles. Find the jewel.</p>
+        <div id="sp-num"></div>
+        <p id="sp-goal"></p>
+        <button id="start-btn" class="btn primary" type="button">
+          Cut today’s gem
+        </button>
+        <div id="sp-meta"></div>
+      </div>
+    </main>
+    <script src="splash.js" type="module"></script>
+  </body>
+</html>

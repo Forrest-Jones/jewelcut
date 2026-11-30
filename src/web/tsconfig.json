@@ -1,0 +1,6 @@
+// TypeScript config for the standalone web build.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {"lib": ["DOM", "ES2023"]},
+  "references": [{"path": "../shared/"}, {"path": "../client/"}]
+}

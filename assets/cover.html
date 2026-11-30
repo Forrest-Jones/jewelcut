@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+    }
+    body {
+      width: 1800px;
+      height: 1200px;
+      overflow: hidden;
+      font-family: ui-rounded, system-ui, 'Noto Sans', sans-serif;
+      color: #f4f0ff;
+      background:
+        radial-gradient(1100px 800px at 75% 10%, #3a1f8f 0, transparent 60%),
+        radial-gradient(900px 700px at 0% 100%, #0d3a5a 0, transparent 60%),
+        #0b0820;
+      position: relative;
+    }
+    .l {
+      position: absolute;
+      left: 110px;
+      top: 170px;
+      width: 760px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    .logo svg {
+      width: 100px;
+      height: 100px;
+      filter: drop-shadow(0 0 30px rgba(140, 110, 255, 0.8));
+    }
+    h1 {
+      font-size: 118px;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      background: linear-gradient(90deg, #7ef9ff, #8b6bff 50%, #ff5cd6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .tag {
+      font-size: 50px;
+      line-height: 1.2;
+      margin: 40px 0 46px;
+      font-weight: 700;
+    }
+    .tag span {
+      color: #ffd166;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .chip {
+      font-size: 30px;
+      font-weight: 700;
+      padding: 14px 26px;
+      border-radius: 999px;
+      border: 1px solid rgba(185, 166, 255, 0.35);
+      background: rgba(23, 18, 54, 0.8);
+    }
+    .foot {
+      position: absolute;
+      left: 110px;
+      bottom: 80px;
+      font-size: 28px;
+      color: #b3a9d9;
+    }
+    .phone {
+      position: absolute;
+      width: 380px;
+      border-radius: 48px;
+      overflow: hidden;
+      border: 6px solid #2b2163;
+      box-shadow:
+        0 40px 90px rgba(0, 0, 0, 0.6),
+        0 0 70px rgba(140, 90, 255, 0.35);
+    }
+    .phone img {
+      display: block;
+      width: 100%;
+    }
+    .p1 {
+      right: 470px;
+      top: 190px;
+      transform: rotate(-5deg);
+    }
+    .p2 {
+      right: 70px;
+      top: 130px;
+      transform: rotate(4deg);
+    }
+    </style>
+  </head>
+  <body>
+    <div class="l">
+      <div class="logo">
+        <svg viewBox="0 0 32 32" role="img" aria-label="JewelCut gem">
+          <title>JewelCut gem</title>
+          <path d="M8 4h16l6 8-14 17L2 12z" fill="url(#g)" />
+          <path
+            d="M2 12h28M8 4l4 8 4-8 4 8 4-8M12 12l4 17 4-17"
+            stroke="#fff"
+            stroke-opacity=".6"
+            fill="none"
+            stroke-width=".8"
+          />
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7ef9ff" />
+              <stop offset=".5" stop-color="#8b6bff" />
+              <stop offset="1" stop-color="#ff5cd6" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <h1>JewelCut</h1>
+      </div>
+      <p class="tag">
+        One gem a day.<br>Cut it into triangles.<br>
+        <span>Find the 💎 jewel.</span>
+      </p>
+      <div class="chips">
+        <span class="chip">3 daily goals</span><span class="chip">3 tries</span
+        ><span class="chip">Streaks &amp; leaderboards</span
+        ><span class="chip">Comment your result</span>
+      </div>
+    </div>
+    <div class="phone p1">
+      <img alt="Graded cut" src="../screenshots/web-3-graded.png">
+    </div>
+    <div class="phone p2">
+      <img alt="The jewel" src="../screenshots/web-5-jewel.png">
+    </div>
+    <div class="foot">A daily puzzle for Reddit · built on Devvit Web</div>
+  </body>
+</html>
